@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
     <head>
-        <title>Grace Profile : Base 2024.2.1-SNAPSHOT</title>
+        <title>Grace Profile : Base 2025.0.0-SNAPSHOT</title>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <link rel="stylesheet" href="../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8" />
         <link rel="stylesheet" href="../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8" />
@@ -30,7 +30,7 @@ function addJsClass(el) {
                 <div class="docHeader">
                     <h1 class="docTitle">Grace Profile : Base</h1>
                     <h3 class="docSubTitle">A Grace profile for other profiles to extend from</h3>
-                    <span class="docVersion">2024.2.1-SNAPSHOT</span>
+                    <span class="docVersion">2025.0.0-SNAPSHOT</span>
                 </div>
             </div>
             <div class="navLinks">
@@ -71,7 +71,7 @@ function addJsClass(el) {
                         <div class="project">
                             <h1>Grace Profile : Base</h1>
                             <p><strong>Authors:</strong> Michael Yan</p>
-                            <p><strong>Version:</strong> 2024.2.1-SNAPSHOT</p>
+                            <p><strong>Version:</strong> 2025.0.0-SNAPSHOT</p>
                             
                         </div>
 
@@ -101,7 +101,7 @@ function addJsClass(el) {
 <h1 id="introduction"><a class="anchor" href="#introduction"></a>1 Introduction</h1>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/introduction.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/introduction.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -118,7 +118,7 @@ function addJsClass(el) {
 <h1 id="releases"><a class="anchor" href="#releases"></a>2 Release History</h1>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/releases.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/releases.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -136,6 +136,10 @@ function addJsClass(el) {
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Profile Version</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Grace Version</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/base/tree/2025.0.x">2025.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2025.0.x</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/base/tree/2024.2.x">2024.2.x</a></p></td>
@@ -184,7 +188,7 @@ function addJsClass(el) {
 <h2 id="2024.x"><a class="anchor" href="#2024.x"></a>2.1 What's new in 2024.x</h2>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/releases/2024.x.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/releases/2024.x.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -829,7 +833,7 @@ function addJsClass(el) {
 <h2 id="2023.x"><a class="anchor" href="#2023.x"></a>2.2 What's new in 2023.x</h2>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/releases/2023.x.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/releases/2023.x.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -1924,7 +1928,7 @@ function addJsClass(el) {
 <h1 id="upgrade"><a class="anchor" href="#upgrade"></a>3 Upgrade</h1>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/upgrade.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/upgrade.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -1947,11 +1951,11 @@ Currently, Grace framework does not provide a direct <code>upgrade</code> comman
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2024.2.1-SNAPSHOT
+<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2025.0.0-SNAPSHOT
 $ grace -v
-$ grace create-app com.example.myapp --grace-version=2024.1.0
+$ grace create-app com.example.myapp --grace-version=2024.2.0
 $ cd myapp
-$ git init && git add . && git commit -m "Generated by Grace 2024.1.0"
+$ git init && git add . && git commit -m "Generated by Grace 2024.2.0"
 $ cd ..
 $ grace create-app com.example.myapp --force
 $ cd myapp
@@ -1963,7 +1967,7 @@ $ git diff</code></pre>
 <h1 id="profileinfo"><a class="anchor" href="#profileinfo"></a>4 Profile Info</h1>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/profileinfo.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/profileinfo.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
@@ -1979,7 +1983,7 @@ $ git diff</code></pre>
 <div class="listingblock">
 <div class="content">
 <pre class="CodeRay highlight"><code data-lang="console">Profile: base
-Version: 2024.2.1-SNAPSHOT
+Version: 2025.0.0-SNAPSHOT
 Extends:
 Description: The base profile extended by other profiles
 
@@ -2049,7 +2053,7 @@ rest                                               Adds support for JSON and Mar
 <div class="listingblock">
 <div class="content">
 <pre class="CodeRay highlight"><code data-lang="groovy">dependencies {
-    profile "org.graceframework.profiles:base:2024.2.1-SNAPSHOT"
+    profile "org.graceframework.profiles:base:2025.0.0-SNAPSHOT"
 }</code></pre>
 </div>
 </div>
@@ -2058,7 +2062,7 @@ rest                                               Adds support for JSON and Mar
 <h1 id="support"><a class="anchor" href="#support"></a>5 Support</h1>
 
 <div class='contribute-btn'>
-    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/guide/support.adoc"'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/guide/support.adoc"'>
         <i class='fa fa-pencil-square-o'></i> Improve this doc
     </button>
 </div>
