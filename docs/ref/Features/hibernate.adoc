@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-data-hibernate/2024.0.x/[Grace Data Hibernate]
+* https://graceframework.org/grace-data-hibernate/2024.2.x/[Grace Data Hibernate]

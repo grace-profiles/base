@@ -21,4 +21,4 @@ dependencies {
 
 === Resources
 
-* https://plugins.graceframework.org/grace-asset-pipeline/7.0.x/[Grace Asset Pipeline]
+* https://plugins.graceframework.org/grace-asset-pipeline/7.2.x/[Grace Asset Pipeline]
