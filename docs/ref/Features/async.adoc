@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-async/7.0.x/[Grace Async Framework]
+* https://graceframework.org/grace-async/7.2.x/[Grace Async Framework]
