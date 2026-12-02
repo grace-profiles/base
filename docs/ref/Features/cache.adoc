@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-cache/7.0.x/[Grace Cache]
+* https://graceframework.org/grace-cache/8.0.x/[Grace Cache]

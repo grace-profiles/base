@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-database-migration/7.0.x/[Grace Database Migration]
+* https://graceframework.org/grace-database-migration/8.0.x/[Grace Database Migration]

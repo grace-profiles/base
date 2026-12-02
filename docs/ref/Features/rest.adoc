@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-views/7.2.x/[Grace Views]
+* https://graceframework.org/grace-views/8.0.x/[Grace Views]

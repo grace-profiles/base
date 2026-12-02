@@ -17,4 +17,4 @@ dependencies {
 
 === Resources
 
-* https://graceframework.org/grace-events/7.2.x/[Grace Events Framework]
+* https://graceframework.org/grace-events/8.0.x/[Grace Events Framework]
