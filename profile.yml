@@ -1,18 +1,1 @@
 description: The base profile extended by other profiles
-skeleton:
-    executable: ["**/gradlew*", "**/grailsw*"]
-    binaryExtensions: ["png", "gif", "jpg", "jpeg", "ico", "icns", "pdf", "zip", "jar", "class"]
-repositories:
-    - "mavenCentral()"
-build:
-    repositories:
-        - "mavenCentral()"
-        - "gradlePluginPortal()"
-    plugins:
-        - eclipse
-        - idea
-dependencies:
-    - scope: build
-      coords: "org.graceframework:grace-gradle-plugin:@grace.version@"
-    - scope: testCompile
-      coords: "org.graceframework:grace-boot-test"
