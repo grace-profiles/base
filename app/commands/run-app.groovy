@@ -1,19 +1,17 @@
 description('Runs a Grace application') {
     usage 'grace run-app'
     synonyms 'run'
-    flag name: 'debug-jvm', description: 'Starts the JVM in debug mode allowing attachment of a remote debugger'
-    flag name: 'https', description: 'Starts Grace in HTTPS mode on port 8443'
-    flag name: 'port', description: 'Specifies the port which to start Grace on (defaults to 8080 or 8443 for HTTPS)'
-    flag name: 'host', description: 'Specifies the host to bind to'
-    flag name: 'verbose', description: 'Show more output from the build during startup'
+    flag name: 'host', type: 'integer', description: 'Specifies the host to bind to', banner: 'HOST', required: false
+    flag name: 'port', type: 'integer', description: 'Specifies the port which to start Grace on (defaults to 8080 or 8443 for HTTPS)', banner: 'PORT', required: false
+    flag name: 'debug-jvm', type: 'boolean', description: 'Starts the JVM in debug mode allowing attachment of a remote debugger', required: false
+    flag name: 'help', aliases: '-h', type: 'boolean', description: 'Print the options and usage', required: false
+    flag name: 'env', aliases: '-e', type: 'string', description: 'The environment to run in (e.g. test / dev / prod).', banner: 'ENV', required: false
+    flag name: 'stacktrace', type: 'boolean', description: 'Show full stacktrace', required: false
+    flag name: 'verbose', type: 'boolean', description: 'Show verbose output', required: false
 }
 
-if (!commandLine.isEnvironmentSet()) {
-    System.setProperty('grails.env', 'dev')
-}
-else {
-    System.setProperty('grails.env', commandLine.environment)
-}
+String env = commandLine.optionValue('env') ?: commandLine.optionValue('e') ?: 'dev'
+System.setProperty('grails.env', env)
 
 // add debug flag if present
 try {
