@@ -1,5 +1,5 @@
 hibernate:
-    dialect: <% if (options['database'] == 'h2') { %>org.hibernate.dialect.H2Dialect<% } else if (options['database'] == 'mariadb') { %>org.hibernate.dialect.MariaDBDialect<% } else if (options['database'] == 'mysql') { %>org.hibernate.dialect.MySQLDialect<% } else if (options['database'] == 'postgresql') { %>org.hibernate.dialect.PostgreSQL10Dialect<% } else if (options['database'] == 'sqlserver') { %>org.hibernate.dialect.SQLServerDialect<% } else if (options['database'] == 'oracle') { %>org.hibernate.dialect.Oracle12cDialect<% } else if (options['database'] == 'hsqldb') { %>org.hibernate.dialect.HSQLDialect<% } else { %><% } %>
+    dialect: <% if (options['database'] == 'h2') { %>org.hibernate.dialect.H2Dialect<% } else if (options['database'] == 'mariadb') { %>org.hibernate.dialect.MariaDB106Dialect<% } else if (options['database'] == 'mysql') { %>org.hibernate.dialect.MySQL8Dialect<% } else if (options['database'] == 'postgresql') { %>org.hibernate.dialect.PostgreSQL10Dialect<% } else if (options['database'] == 'sqlserver') { %>org.hibernate.dialect.SQLServer2016Dialect<% } else if (options['database'] == 'oracle') { %>org.hibernate.dialect.Oracle12cDialect<% } else if (options['database'] == 'hsqldb') { %>org.hibernate.dialect.HSQLDialect<% } else { %><% }%>
     cache:
         queries: false
         use_second_level_cache: false
