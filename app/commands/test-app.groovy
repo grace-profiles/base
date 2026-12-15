@@ -3,10 +3,10 @@ description('Runs the applications tests') {
     completer org.grails.cli.command.completers.TestsCompleter
     synonyms 'test'
     argument name: 'Test Name', description: 'The name of the test to run (optional)', required: false
-    flag name: 'debug-jvm', description: 'Starts the JVM in debug mode allowing attachment of a remote debugger'
-    flag name: 'unit', description: 'Run unit tests (test target)'
-    flag name: 'integration', description: 'Run integration tests (integrationTest target)'
-    flag name: 'clean', description: 'Re-run all tests (cleanTest cleanIntegrationTest target)'
+    flag name: 'unit', type: 'boolean', description: 'Run unit tests (test target)', required: false
+    flag name: 'integration', type: 'boolean', description: 'Run integration tests (integrationTest target)', required: false
+    flag name: 'clean', type: 'boolean', description: 'Re-run all tests (cleanTest cleanIntegrationTest target)', required: false
+    flag name: 'debug-jvm', type: 'boolean', description: 'Starts the JVM in debug mode allowing attachment of a remote debugger', required: false
 }
 
 // configure environment to test is not specified
