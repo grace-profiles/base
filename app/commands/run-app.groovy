@@ -1,6 +1,5 @@
 description('Runs a Grace application') {
     usage 'grace run-app'
-    synonyms 'run'
     flag name: 'host', type: 'string', description: 'Specifies the host to bind to', banner: 'HOST', required: false
     flag name: 'port', type: 'integer', description: 'Specifies the port which to start Grace on (defaults to 8080 or 8443 for HTTPS)', banner: 'PORT', required: false
     flag name: 'debug-jvm', type: 'boolean', description: 'Starts the JVM in debug mode allowing attachment of a remote debugger', required: false
