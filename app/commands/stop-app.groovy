@@ -3,8 +3,8 @@ import org.grails.io.support.*
 description('Stops the running Grace application') {
     usage 'grace stop-app'
     synonyms 'stop'
-    flag name: 'port', description: 'Specifies the port which the Grace application is running on (defaults to 8080 or 8443 for HTTPS)'
-    flag name: 'host', description: 'Specifies the host the Grace application is bound to'
+    flag name: 'host', type: 'string', description: 'Specifies the host the Grace application is bound to', banner: 'HOST', required: false
+    flag name: 'port', type: 'integer', description: 'Specifies the port which the Grace application is running on (defaults to 8080 or 8443 for HTTPS)', banner: 'PORT', required: false
 }
 
 System.setProperty('run-app.running', 'false')
