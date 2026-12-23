@@ -6,3 +6,9 @@ build:
 dependencies:
     - scope: compile
       coords: "org.graceframework:grace-boot-rest"
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-json"
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-markup"
+    - scope: testCompile
+      coords: "org.graceframework.views:grace-views-test"
