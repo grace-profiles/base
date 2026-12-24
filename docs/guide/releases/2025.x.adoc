@@ -1,3 +1,44 @@
+=== 2025.0.0-RC1
+
+link:{github}/releases/tag/v2025.0.0-RC1[release notes]
+
+🛠 Improvements
+
+* Add release notes for 2025.0.0-RC1
+* Update doc for 'rest' feature link:{github}/issues/178[#178]
+* Update upgrade.adoc
+* Correct the group of groovy dependency link:{github}/issues/176[#176]
+* Update doc for 'assemble' command link:{github}/issues/175[#175]
+* Update usage and set default env to 'prod' for `assemble` command link:{github}/issues/173[#173]
+* Remove synonyms 'war' for `assemble` command link:{github}/issues/172[#172]
+* Update doc for 'run-app' command link:{github}/issues/170[#170]
+* Update doc for 'about' command link:{github}/issues/168[#168]
+* The `rest` feature provides explicit dependencies on grace-views-json and grace-views-markup link:{github}/issues/164[#164]
+* Rename projectVersion to version link:{github}/issues/163[#163]
+* Remove deprecated `dependency-report` command link:{github}/issues/162[#162]
+* Remove deprecated `bug-report` command link:{github}/issues/161[#161]
+* Add type and required to flags for `test-app` command link:{github}/issues/160[#160]
+* Add type and banner for `stop-app` command link:{github}/issues/159[#159]
+* Add type and required for `force` option link:{github}/issues/158[#158]
+* Remove synonyms `run` for `run-app` command link:{github}/issues/157[#157]
+* Fixes wrong type of `host` option link:{github}/issues/156[#156]
+* Support specify the environment for the command `assemble` with the `--env` or `-e` options link:{github}/issues/155[#155]
+* Support specify the environment for the command `shell` with the `--env` or `-e` options link:{github}/issues/154[#154]
+* Support specify the environment for the command `console` with the `--env` or `-e` options link:{github}/issues/153[#153]
+* Support specify the environment for the command `run-app` with the `--env` or `-e` options link:{github}/issues/152[#152]
+* Hibernate: Use the new dialect for mariadb, mysql, sqlserver link:{github}/issues/151[#151]
+* Hibernate: add supports for Oracle and HSQLDB link:{github}/issues/150[#150]
+* Simplify base's profile.yml link:{github}/issues/149[#149]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2025.0.0-M4 link:{github}/issues/148[#148]
+* Upgrade to Gradle 9.9.4 link:{github}/issues/147[#147]
+
+⚙️ Tasks
+
+* Release v2025.0.0-RC1
+
 === 2025.0.0-M1
 
 link:{github}/releases/tag/v2025.0.0-M1[release notes]
