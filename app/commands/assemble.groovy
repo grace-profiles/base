@@ -1,5 +1,5 @@
 description('Creates a JAR or WAR archive for production deployment') {
-    usage 'grace [ENV] assemble'
+    usage 'grace assemble'
     synonyms 'package'
     flag name: 'clean', type: 'boolean', description: "Execute 'clean' prior to assemble", required: false
     flag name: 'env', aliases: '-e', type: 'string', description: "The environment to run 'assemble' in (e.g. test / dev / prod), default: prod", banner: 'ENV', required: false
@@ -7,7 +7,7 @@ description('Creates a JAR or WAR archive for production deployment') {
 
 // configure environment to production if it is not specified
 if (!commandLine.isEnvironmentSet()) {
-    String env = commandLine.optionValue('env') ?: commandLine.optionValue('e') ?: 'dev'
+    String env = commandLine.optionValue('env') ?: commandLine.optionValue('e') ?: 'prod'
     System.setProperty('grails.env', env)
 }
 else {
