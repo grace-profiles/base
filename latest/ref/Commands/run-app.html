@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
 <head>
-    <title>Grace Profile : Base 2024.2.2-SNAPSHOT</title>
+    <title>Grace Profile : Base 2025.0.0-SNAPSHOT</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link rel="stylesheet" href="../../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8"/>
     <link rel="stylesheet" href="../../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8"/>
@@ -79,7 +79,7 @@ function addJsClass(el) {
                 <span id='toggle-col1' class="toggle">(<a href="#" onclick="localToggle(); return false;">Quick Reference</a>)</span>
                 
                 <div class='contribute-btn'>
-                    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/ref/Commands/run-app.adoc"'>
+                    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/ref/Commands/run-app.adoc"'>
                         <i class='fa fa-pencil-square-o'></i> Improve this doc
                     </button>
                 </div>
@@ -120,12 +120,17 @@ function addJsClass(el) {
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">port</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the port which to start Grace on</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">string, default: 8080 for HTTP or 8443 for HTTPS</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the port which to start Grace on, default: 8080 for HTTP or 8443 for HTTPS</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">host</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the host to bind to</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">env</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The environment to run in (e.g. test / dev / prod). Default: dev</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
 </tr>
 <tr>
@@ -151,7 +156,7 @@ function addJsClass(el) {
    \__Y__/   | \____/|| |    ( ( | |( (___ ( (/ /
     =====     \_____/ |_|     \_||_| \____) \____)
   ================================================
-  :: Grace ::                          (v2024.2.2)
+  :: Grace ::                          (v2025.0.0)
 
 2026-12-24T04:13:58.893+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : Starting Application using Java 17.0.20 with PID 52542 (...)
 2026-12-24T04:13:58.894+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : The following 1 profile is active: &quot;development&quot;
@@ -161,7 +166,7 @@ function addJsClass(el) {
 ...
 2026-12-24T04:14:00.255+08:00  INFO 52542 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
 2026-12-24T04:14:00.262+08:00  INFO 52542 --- [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-24T04:14:00.262+08:00  INFO 52542 --- [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.63]
+2026-12-24T04:14:00.262+08:00  INFO 52542 --- [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
 ...
 2026-12-24T04:14:01.059+08:00  INFO 52542 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
 2026-12-24T04:14:01.114+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : Started Application in 2.419 seconds (process running for 2.805)</code></pre>
