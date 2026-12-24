@@ -1,7 +1,7 @@
 description('Creates a JAR or WAR archive for production deployment') {
     usage 'grace [ENV] assemble'
-    synonyms 'war', 'package'
-    flag name: 'clean', type: 'boolean', description: "Execute 'clean' prior to creating WAR", required: false
+    synonyms 'package'
+    flag name: 'clean', type: 'boolean', description: "Execute 'clean' prior to assemble", required: false
     flag name: 'env', aliases: '-e', type: 'string', description: "The environment to run 'assemble' in (e.g. test / dev / prod), default: prod", banner: 'ENV', required: false
 }
 
