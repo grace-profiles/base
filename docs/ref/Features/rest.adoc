@@ -12,6 +12,8 @@ Add `grace-boot-rest` dependency to build.gradle,
 ----
 dependencies {
     implementation "org.graceframework:grace-boot-rest"
+    implementation "org.graceframework.views:grace-views-json"
+    implementation "org.graceframework.views:grace-views-markup"
 }
 ----
 
