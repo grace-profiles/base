@@ -6,7 +6,7 @@ Creates a JAR or WAR archive for production deployment.
 
 === Synonyms
 
-`war`, `package`
+`package`
 
 === Usage
 
