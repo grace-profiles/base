@@ -8,9 +8,26 @@ Creates a JAR or WAR archive for production deployment.
 
 `package`
 
+=== Flags
+
+[cols="1,2,1"]
+|===
+|**Name**
+|**Description**
+|**Type**
+
+|clean
+|Execute 'clean' prior to creating WAR, default: false
+|boolean
+
+|env
+|The environment to run 'assemble' in (e.g. test / dev / prod), default: prod
+|string
+|===
+
 === Usage
 
 [source,console]
 ----
-$ grace [ENV] assemble
+$ grace assemble --env prod
 ----
