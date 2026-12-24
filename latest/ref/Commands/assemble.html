@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
 <head>
-    <title>Grace Profile : Base 2025.0.0-SNAPSHOT</title>
+    <title>Grace Profile : Base 2024.2.2</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link rel="stylesheet" href="../../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8"/>
     <link rel="stylesheet" href="../../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8"/>
@@ -79,7 +79,7 @@ function addJsClass(el) {
                 <span id='toggle-col1' class="toggle">(<a href="#" onclick="localToggle(); return false;">Quick Reference</a>)</span>
                 
                 <div class='contribute-btn'>
-                    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2025.0.x/docs/ref/Commands/assemble.adoc"'>
+                    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/base/edit/2024.2.x/docs/ref/Commands/assemble.adoc"'>
                         <i class='fa fa-pencil-square-o'></i> Improve this doc
                     </button>
                 </div>
@@ -101,37 +101,10 @@ function addJsClass(el) {
 </div>
 </div>
 <div class="sect2">
-<h3 id="_flags">Flags</h3>
-<table class="tableblock frame-all grid-all stretch">
-<colgroup>
-<col style="width: 25%;">
-<col style="width: 50%;">
-<col style="width: 25%;">
-</colgroup>
-<tbody>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Name</strong></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Description</strong></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Type</strong></p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">clean</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Execute 'clean' prior to creating WAR, default: false</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">boolean</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">env</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">The environment to run 'assemble' in (e.g. test / dev / prod), default: prod</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="sect2">
 <h3 id="_usage">Usage</h3>
 <div class="listingblock">
 <div class="content">
-<pre class="CodeRay highlight"><code data-lang="console">$ grace assemble --env prod</code></pre>
+<pre class="CodeRay highlight"><code data-lang="console">$ grace [ENV] assemble</code></pre>
 </div>
 </div>
 </div>
