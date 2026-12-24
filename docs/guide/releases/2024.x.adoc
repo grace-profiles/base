@@ -1,3 +1,22 @@
+=== 2024.2.2
+
+link:{github}/releases/tag/v2024.2.2[release notes]
+
+🛠 Improvements
+
+* Add release notes for 2024.2.2
+* Update upgrade.adoc
+* Correct the group of groovy dependency link:{github}/issues/176[#176]
+* Update doc for 'assemble' command link:{github}/issues/174[#174]
+* Remove synonyms 'war' for `assemble` command link:{github}/issues/171[#171]
+* Update doc for 'run-app' command link:{github}/issues/169[#169]
+* Update doc for 'about' command link:{github}/issues/167[#167]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2024.2.1 link:{github}/issues/166[#166]
+* Upgrade to Gradle 8.14.9 link:{github}/issues/165[#165]
+
 === 2024.2.1
 
 link:{github}/releases/tag/v2024.2.1[release notes]
@@ -18,7 +37,6 @@ link:{github}/releases/tag/v2024.2.1[release notes]
 ⚙️ Tasks
 
 * Release v2024.2.1
-* Next development version: 2024.2.1-SNAPSHOT 
 
 === 2024.2.0
 
