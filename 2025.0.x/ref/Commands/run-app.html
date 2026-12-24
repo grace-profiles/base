@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
 <head>
-    <title>Grace Profile : Base 2025.0.0-M1</title>
+    <title>Grace Profile : Base 2025.0.0-SNAPSHOT</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link rel="stylesheet" href="../../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8"/>
     <link rel="stylesheet" href="../../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8"/>
@@ -120,12 +120,17 @@ function addJsClass(el) {
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">port</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the port which to start Grace on</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">string, default: 8080 for HTTP or 8443 for HTTPS</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the port which to start Grace on, default: 8080 for HTTP or 8443 for HTTPS</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">host</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Specifies the host to bind to</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">env</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The environment to run in (e.g. test / dev / prod). Default: dev</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
 </tr>
 <tr>
@@ -148,20 +153,23 @@ function addJsClass(el) {
               / _____)
  o  o   o  o | /  ___   ____   ____   ____   ____
   \/ \^/ \/  | | (___) / ___) / _  | / ___) / _  )
-   \_____/   | \____/|| |    ( ( | |( (___ ( (/ /
+   \__Y__/   | \____/|| |    ( ( | |( (___ ( (/ /
     =====     \_____/ |_|     \_||_| \____) \____)
   ================================================
-  :: Grace ::                          (v2023.3.0)
+  :: Grace ::                          (v2025.0.0)
 
-2025-05-14T13:12:44.063+08:00  INFO 47323 --- [  restartedMain] grace.apps.Application                   : Starting Application using Java 17.0.15 with PID 47323 (...)
-2025-05-14T13:12:44.064+08:00  INFO 47323 --- [  restartedMain] grace.apps.Application                   : The following 1 profile is active: &quot;development&quot;
+2026-12-24T04:13:58.893+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : Starting Application using Java 17.0.20 with PID 52542 (...)
+2026-12-24T04:13:58.894+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : The following 1 profile is active: &quot;development&quot;
+2026-12-24T04:13:58.913+08:00  INFO 52542 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-24T04:13:58.913+08:00  INFO 52542 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-24T04:13:59.428+08:00  INFO 52542 --- [  restartedMain] g.plugins.DefaultGrailsPluginManager     : Total 24 plugins loaded successfully, take in 75 ms
 ...
-2025-05-14T13:12:46.006+08:00  INFO 47323 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-05-14T13:12:46.012+08:00  INFO 47323 --- [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-05-14T13:12:46.013+08:00  INFO 47323 --- [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-12-24T04:14:00.255+08:00  INFO 52542 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-24T04:14:00.262+08:00  INFO 52542 --- [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T04:14:00.262+08:00  INFO 52542 --- [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
 ...
-2025-05-14T13:12:46.945+08:00  INFO 47323 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-05-14T13:12:47.014+08:00  INFO 47323 --- [  restartedMain] grace.apps.Application                   : Started Application in 3.156 seconds (process running for 3.529)</code></pre>
+2026-12-24T04:14:01.059+08:00  INFO 52542 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-24T04:14:01.114+08:00  INFO 52542 --- [  restartedMain] grace.apps.Application                   : Started Application in 2.419 seconds (process running for 2.805)</code></pre>
 </div>
 </div>
 </div>

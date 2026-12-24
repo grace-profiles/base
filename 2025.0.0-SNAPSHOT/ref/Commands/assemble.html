@@ -97,14 +97,41 @@ function addJsClass(el) {
 <div class="sect2">
 <h3 id="_synonyms">Synonyms</h3>
 <div class="paragraph">
-<p><code>war</code>, <code>package</code></p>
+<p><code>package</code></p>
 </div>
+</div>
+<div class="sect2">
+<h3 id="_flags">Flags</h3>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 50%;">
+<col style="width: 25%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Name</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Description</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Type</strong></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">clean</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Execute 'clean' prior to creating WAR, default: false</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">boolean</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">env</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The environment to run 'assemble' in (e.g. test / dev / prod), default: prod</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">string</p></td>
+</tr>
+</tbody>
+</table>
 </div>
 <div class="sect2">
 <h3 id="_usage">Usage</h3>
 <div class="listingblock">
 <div class="content">
-<pre class="CodeRay highlight"><code data-lang="console">$ grace [ENV] assemble</code></pre>
+<pre class="CodeRay highlight"><code data-lang="console">$ grace assemble --env prod</code></pre>
 </div>
 </div>
 </div>
